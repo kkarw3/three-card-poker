@@ -1,4 +1,4 @@
-# CS 342 — Project 2: Three Card Poker (Two-Player Edition)
+# Three Card Poker (Two-Player Edition)
 
 A Java 25 and JavaFX 25 desktop implementation of Two-Player Three Card Poker.
 
