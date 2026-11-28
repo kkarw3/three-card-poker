@@ -2,6 +2,8 @@
 
 A Java 25 and JavaFX 25 desktop implementation of Two-Player Three Card Poker.
 
+<img width="1912" height="1142" alt="three-card-poker" src="https://github.com/user-attachments/assets/a353477d-23f2-41ad-9e54-eee0a76ad29c" />
+
 ---
 
 ## How to Build and Run the Application
