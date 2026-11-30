@@ -44,3 +44,7 @@ The Service Folder contains all code pertaining to the different phases of the g
 
 ### Controller Folder (poker/controller)
 The Controller Folder contains all code pertaining to the UI buttons and animations. This is where you'll find FXML definitions for buttons & code for animations and other visuals.
+
+## Demo Video
+A demo video for Three Card Poker can be found below.
+https://github.com/user-attachments/assets/f22a949a-3916-42d0-8bce-53ebf1e8722c
